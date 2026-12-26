@@ -33,4 +33,4 @@ The LSTM ablation uses `--networks LSTM --methods QWOA`. GPU training is not bit
 so a re-run may differ slightly from the recorded values.
 
 ## Data
-Hourly load, 2019-2021: [ADD SOURCE AND LINK]
+Hourly load 2019–2021, derived from https://doi.org/10.17632/fdfftr3tc2.1 (CC BY 4.0).
